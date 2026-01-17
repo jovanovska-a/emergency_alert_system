@@ -1,0 +1,6 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.EmergencyAlertSystem" parent="Theme.Material3.DayNight.NoActionBar">
+    </style>
+
+    <style name="Theme.EmergencyAlertSystem" parent="Base.Theme.EmergencyAlertSystem" />
+</resources>

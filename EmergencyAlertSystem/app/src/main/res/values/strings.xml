@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Emergency Alert System</string>
+
+    <string name="screen1">Receive Real-Time Alerts</string>
+    <string name="screen2">Look For Incidents Nearby</string>
+    <string name="screen3">Ask For Help Immediately</string>
+
+    <string name="screen1desc">Receive real-time notifications about nearby emergencies and risks. Be able to stay safe and offer help to those around you.</string>
+    <string name="screen2desc">Explore an interactive map with highlighted incidents near you. Stay aware about the risks in your surroundings.</string>
+    <string name="screen3desc">Connect to the emergency responders and contacts instantly, with a simple tap. Get immediate assistance in a critical situations.</string>
+    <string name="respondersdescs">Help people by receiving real‑time notifications about SOS alerts sent in emergency situations. Try to provide immediate assistance for those matching your department.</string>
+
+    <string name="startdesc">Welcome to Emergency Alert System. Stay informed, remain vigilant, and try to respond when it matters most.</string>
+</resources>

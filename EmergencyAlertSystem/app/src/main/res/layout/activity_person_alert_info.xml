@@ -1,0 +1,355 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/off_white">
+
+    <include
+        android:id="@+id/include_toolbar"
+        layout="@layout/toolbar_menu2"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/card_info"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="64dp"
+        android:layout_marginEnd="20dp"
+        android:layout_marginBottom="64dp"
+        app:cardCornerRadius="18dp"
+        app:cardElevation="8dp"
+        android:clickable="false"
+        android:focusable="false"
+        app:cardBackgroundColor="@color/white"
+        app:layout_constraintTop_toBottomOf="@id/include_toolbar"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fillViewport="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="24dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center_horizontal">
+
+                    <TextView
+                        android:id="@+id/tv_full_name_header"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/poppins_semibold"
+                        android:text="Full Name"
+                        android:textColor="#470411"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:layout_marginBottom="10dp"/>
+
+                    <androidx.cardview.widget.CardView
+                        android:layout_width="100dp"
+                        android:layout_height="100dp"
+                        app:cardCornerRadius="60dp"
+                        app:cardElevation="2dp"
+                        android:layout_gravity="center_horizontal"
+                        android:layout_marginBottom="15dp">
+
+                        <ImageView
+                            android:id="@+id/img_profile"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:scaleType="centerCrop"
+                            android:clickable="true"
+                            android:focusable="true" />
+                    </androidx.cardview.widget.CardView>
+                </LinearLayout>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="#C1CBC9"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginBottom="5dp"
+                    android:layout_marginStart="30dp"
+                    android:layout_marginEnd="30dp"/>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="start"
+                    android:orientation="vertical"
+                    android:padding="10dp">
+
+                    <TextView
+                        android:id="@+id/label_phone"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/poppins_semibold"
+                        android:paddingTop="10dp"
+                        android:text="Phone Number"
+                        android:textColor="#8F032D"
+                        android:textSize="15sp" />
+
+                    <TextView
+                        android:id="@+id/tv_phone"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="12dp"
+                        android:fontFamily="@font/poppins"
+                        android:text="-"
+                        android:textColor="#69B8C2"
+                        android:textSize="14sp" />
+
+                    <TextView
+                        android:id="@+id/label_home_address"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/poppins_semibold"
+                        android:text="Home Address"
+                        android:textColor="#8F032D"
+                        android:textSize="15sp" />
+
+                    <TextView
+                        android:id="@+id/tv_home_address"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="12dp"
+                        android:fontFamily="@font/poppins"
+                        android:text="-"
+                        android:textColor="#69B8C2"
+                        android:textSize="14sp" />
+
+                    <TextView
+                        android:id="@+id/label_work_title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/poppins_semibold"
+                        android:text="Work Title"
+                        android:textColor="#8F032D"
+                        android:textSize="15sp" />
+
+                    <TextView
+                        android:id="@+id/tv_work_title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="12dp"
+                        android:fontFamily="@font/poppins"
+                        android:text="-"
+                        android:textColor="#69B8C2"
+                        android:textSize="14sp" />
+
+                    <TextView
+                        android:id="@+id/label_work_address"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/poppins_semibold"
+                        android:text="Work Address"
+                        android:textColor="#8F032D"
+                        android:textSize="15sp" />
+
+                    <TextView
+                        android:id="@+id/tv_work_address"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="12dp"
+                        android:fontFamily="@font/poppins"
+                        android:text="-"
+                        android:textColor="#69B8C2"
+                        android:textSize="14sp" />
+
+                    <TextView
+                        android:id="@+id/label_gender"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/poppins_semibold"
+                        android:text="Gender"
+                        android:textColor="#8F032D"
+                        android:textSize="15sp" />
+
+                    <TextView
+                        android:id="@+id/tv_gender"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="12dp"
+                        android:fontFamily="@font/poppins"
+                        android:text="-"
+                        android:textColor="#69B8C2"
+                        android:textSize="14sp" />
+
+                    <TextView
+                        android:id="@+id/label_birth_date"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:fontFamily="@font/poppins_semibold"
+                        android:text="Birth Date"
+                        android:textColor="#8F032D"
+                        android:textSize="15sp" />
+
+                    <TextView
+                        android:id="@+id/tv_birth_date"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="12dp"
+                        android:fontFamily="@font/poppins"
+                        android:text="-"
+                        android:textColor="#69B8C2"
+                        android:textSize="14sp" />
+
+                    <TextView
+                        android:id="@+id/label_ssn"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/poppins_semibold"
+                        android:text="SSN"
+                        android:textColor="#8F032D"
+                        android:textSize="15sp" />
+
+                    <TextView
+                        android:id="@+id/tv_ssn"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="12dp"
+                        android:fontFamily="@font/poppins"
+                        android:text="-"
+                        android:textColor="#69B8C2"
+                        android:textSize="14sp" />
+
+                    <TextView
+                        android:id="@+id/label_blood_type"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/poppins_semibold"
+                        android:text="Blood Type"
+                        android:textColor="#8F032D"
+                        android:textSize="15sp" />
+
+                    <TextView
+                        android:id="@+id/tv_blood_type"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="12dp"
+                        android:fontFamily="@font/poppins"
+                        android:text="-"
+                        android:textColor="#69B8C2"
+                        android:textSize="14sp" />
+
+                    <TextView
+                        android:id="@+id/label_insurance_status"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/poppins_semibold"
+                        android:text="Insurance Status"
+                        android:textColor="#8F032D"
+                        android:textSize="15sp" />
+
+                    <TextView
+                        android:id="@+id/tv_insurance_status"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="8dp"
+                        android:fontFamily="@font/poppins"
+                        android:text="-"
+                        android:textColor="#69B8C2"
+                        android:textSize="14sp" />
+
+                    <TextView
+                        android:id="@+id/label_pregnancy_status"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/poppins_semibold"
+                        android:text="Pregnancy Status"
+                        android:textColor="#8F032D"
+                        android:textSize="15sp" />
+
+                    <TextView
+                        android:id="@+id/tv_pregnancy_status"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="4dp"
+                        android:fontFamily="@font/poppins"
+                        android:text="-"
+                        android:textColor="#69B8C2"
+                        android:textSize="14sp" />
+
+                    <TextView
+                        android:id="@+id/label_allergies"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:fontFamily="@font/poppins_semibold"
+                        android:text="Allergies"
+                        android:textColor="#8F032D"
+                        android:textSize="15sp" />
+
+                    <TextView
+                        android:id="@+id/tv_allergies"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="12dp"
+                        android:fontFamily="@font/poppins"
+                        android:text="-"
+                        android:textColor="#69B8C2"
+                        android:textSize="14sp" />
+
+                    <TextView
+                        android:id="@+id/label_diseases"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/poppins_semibold"
+                        android:text="Chronic Diseases"
+                        android:textColor="#8F032D"
+                        android:textSize="15sp" />
+
+                    <TextView
+                        android:id="@+id/tv_diseases"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="12dp"
+                        android:fontFamily="@font/poppins"
+                        android:text="-"
+                        android:textColor="#69B8C2"
+                        android:textSize="14sp" />
+
+                    <TextView
+                        android:id="@+id/label_emergency_contacts"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/poppins_semibold"
+                        android:text="Emergency Contacts"
+                        android:textColor="#8F032D"
+                        android:textSize="15sp" />
+
+                    <TextView
+                        android:id="@+id/tv_emergency_contacts"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="4dp"
+                        android:fontFamily="@font/poppins"
+                        android:text="-"
+                        android:textColor="#69B8C2"
+                        android:textSize="14sp" />
+
+                </LinearLayout>
+            </LinearLayout>
+        </ScrollView>
+    </androidx.cardview.widget.CardView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

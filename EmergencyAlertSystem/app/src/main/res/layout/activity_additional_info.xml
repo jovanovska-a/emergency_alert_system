@@ -1,0 +1,466 @@
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/off_white"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    tools:context=".InfoAdditionalActivity">
+
+    <include
+        android:id="@+id/include_toolbar"
+        layout="@layout/toolbar_menu"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="130dp"
+        android:fontFamily="@font/poppins_semibold"
+        android:text="Additional Information"
+        android:textColor="#470411"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@id/card_input"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/card_input"
+        android:layout_width="match_parent"
+        android:layout_height="510dp"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="10dp"
+        android:layout_marginTop="5dp"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="8dp"
+        app:cardBackgroundColor="@color/white"
+        app:cardUseCompatPadding="true"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/title">
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fadeScrollbars="false"
+            android:fillViewport="true"
+            android:scrollbars="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="6dp"
+                    android:fontFamily="@font/poppins_semibold"
+                    android:text="Blood Type *"
+                    android:textColor="#8F032D"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
+
+                <Spinner
+                    android:id="@+id/spinner_blood_type"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="15dp"
+                    android:background="@drawable/edittext_bg"
+                    android:fontFamily="@font/poppins"
+                    android:paddingTop="12dp"
+                    android:paddingBottom="12dp"
+                    android:spinnerMode="dropdown" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="6dp"
+                    android:fontFamily="@font/poppins_semibold"
+                    android:text="Allergies"
+                    android:textColor="#8F032D"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/edittext_bg"
+                    android:orientation="vertical"
+                    android:padding="0dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:padding="0dp">
+
+                        <EditText
+                            android:id="@+id/edit_text_allergy"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:background="@null"
+                            android:fontFamily="@font/poppins"
+                            android:hint="Add allergy"
+                            android:imeOptions="actionDone"
+                            android:padding="12dp"
+                            android:textColor="#69B8C2"
+                            android:textColorHint="#333333"
+                            android:textSize="13sp" />
+
+                        <ImageButton
+                            android:id="@+id/btn_add_allergy"
+                            android:layout_width="15dp"
+                            android:layout_height="15dp"
+                            android:layout_marginEnd="15dp"
+                            android:background="?attr/selectableItemBackgroundBorderless"
+                            android:contentDescription="Add allergy"
+                            android:scaleType="centerInside"
+                            android:src="@drawable/plus" />
+                    </LinearLayout>
+
+                    <com.google.android.material.chip.ChipGroup
+                        android:id="@+id/chip_group_allergies"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:paddingStart="6dp"
+                        android:paddingEnd="6dp"
+                        android:paddingBottom="4dp"
+                        app:chipSpacingHorizontal="2dp"
+                        app:chipSpacingVertical="2dp"
+                        app:singleLine="false"
+                        app:singleSelection="false"
+                        android:visibility="gone" />
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="15dp"
+                    android:layout_marginBottom="6dp"
+                    android:fontFamily="@font/poppins_semibold"
+                    android:text="Chronic Diseases"
+                    android:textColor="#8F032D"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/edittext_bg"
+                    android:orientation="vertical"
+                    android:padding="0dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:padding="0dp">
+
+                        <EditText
+                            android:id="@+id/edit_text_disease"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:background="@null"
+                            android:fontFamily="@font/poppins"
+                            android:hint="Add disease"
+                            android:imeOptions="actionDone"
+                            android:padding="12dp"
+                            android:textColor="#69B8C2"
+                            android:textColorHint="#333333"
+                            android:textSize="13sp" />
+
+                        <ImageButton
+                            android:id="@+id/btn_add_disease"
+                            android:layout_width="14dp"
+                            android:layout_height="14dp"
+                            android:layout_marginEnd="15dp"
+                            android:background="?attr/selectableItemBackgroundBorderless"
+                            android:contentDescription="Add disease"
+                            android:scaleType="centerInside"
+                            android:src="@drawable/plus" />
+                    </LinearLayout>
+
+                    <com.google.android.material.chip.ChipGroup
+                        android:id="@+id/chip_group_diseases"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:paddingStart="6dp"
+                        android:paddingEnd="6dp"
+                        android:paddingBottom="4dp"
+                        app:chipSpacingHorizontal="2dp"
+                        app:chipSpacingVertical="2dp"
+                        app:singleLine="false"
+                        app:singleSelection="false"
+                        android:visibility="gone" />
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="15dp"
+                    android:layout_marginBottom="6dp"
+                    android:fontFamily="@font/poppins_semibold"
+                    android:text="Pregnancy Status *"
+                    android:textColor="#8F032D"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
+
+                <Spinner
+                    android:id="@+id/spinner_pregnancy"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="15dp"
+                    android:background="@drawable/edittext_bg"
+                    android:fontFamily="@font/poppins"
+                    android:paddingTop="12dp"
+                    android:paddingBottom="12dp"
+                    android:spinnerMode="dropdown" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="6dp"
+                    android:fontFamily="@font/poppins_semibold"
+                    android:text="Insurance Status *"
+                    android:textColor="#8F032D"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
+
+                <Spinner
+                    android:id="@+id/spinner_insurance"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="10dp"
+                    android:background="@drawable/edittext_bg"
+                    android:fontFamily="@font/poppins"
+                    android:paddingTop="12dp"
+                    android:paddingBottom="12dp"
+                    android:spinnerMode="dropdown" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="6dp"
+                    android:fontFamily="@font/poppins_semibold"
+                    android:text="Emergency Contacts"
+                    android:textColor="#8F032D"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/edittext_bg"
+                    android:orientation="vertical"
+                    android:padding="0dp">
+
+                    <LinearLayout
+                        android:id="@+id/linear_emergency_input"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:padding="0dp">
+
+                        <EditText
+                            android:id="@+id/edt_emergency_number"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:background="@null"
+                            android:fontFamily="@font/poppins"
+                            android:hint="Add contact"
+                            android:imeOptions="actionDone"
+                            android:padding="12dp"
+                            android:textColorHint="#333333"
+                            android:textSize="13sp"
+                            android:enabled="false" />
+
+                        <ImageButton
+                            android:id="@+id/btn_add_emergency_number"
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:layout_marginEnd="15dp"
+                            android:background="?attr/selectableItemBackgroundBorderless"
+                            android:contentDescription="Add contact"
+                            android:scaleType="centerInside"
+                            android:src="@drawable/add_user" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/layout_new_emergency"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="10dp"
+                        android:visibility="gone">
+
+                        <EditText
+                            android:id="@+id/edt_emergency_name"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:hint="Name"
+                            android:fontFamily="@font/poppins"
+                            android:padding="10dp"
+                            android:textSize="13sp"
+                            android:textColor="#69B8C2"
+                            android:textColorHint="#333333" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:gravity="center_vertical">
+
+                            <com.hbb20.CountryCodePicker
+                                android:id="@+id/ccp_emergency"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                app:ccp_autoDetectCountry="false"
+                                app:ccp_showFlag="true"
+                                app:ccp_showPhoneCode="true"
+                                android:paddingBottom="4dp"
+                                app:ccp_textSize="13sp" />
+
+                            <EditText
+                                android:id="@+id/edt_emergency_number_input"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:background="@null"
+                                android:hint="Phone Number"
+                                android:fontFamily="@font/poppins"
+                                android:inputType="phone"
+                                android:textSize="13sp"
+                                android:textColor="#69B8C2"
+                                android:textColorHint="#333333"
+                                android:paddingStart="10dp"
+                                android:paddingEnd="10dp" />
+                        </LinearLayout>
+
+                        <View
+                            android:layout_width="match_parent"
+                            android:layout_height="0.5dp"
+                            android:background="#666666" />
+
+                        <androidx.constraintlayout.widget.ConstraintLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:paddingTop="4dp">
+
+                            <ImageButton
+                                android:id="@+id/btn_confirm_emergency"
+                                android:layout_width="14dp"
+                                android:layout_height="14dp"
+                                android:layout_marginTop="4dp"
+                                android:layout_marginEnd="8dp"
+                                android:background="?attr/selectableItemBackgroundBorderless"
+                                android:contentDescription="Confirm"
+                                android:scaleType="centerInside"
+                                android:src="@drawable/plus"
+                                app:layout_constraintTop_toTopOf="parent"
+                                app:layout_constraintEnd_toEndOf="parent" />
+
+                            <ImageButton
+                                android:id="@+id/btn_cancel_emergency"
+                                android:layout_width="11dp"
+                                android:layout_height="11dp"
+                                android:layout_marginTop="5dp"
+                                android:layout_marginEnd="12dp"
+                                android:background="?attr/selectableItemBackgroundBorderless"
+                                android:contentDescription="Cancel"
+                                android:scaleType="centerInside"
+                                android:src="@drawable/close"
+                                app:layout_constraintTop_toTopOf="parent"
+                                app:layout_constraintEnd_toStartOf="@id/btn_confirm_emergency"
+                                app:layout_constraintBottom_toBottomOf="@id/btn_confirm_emergency" />
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+                    </LinearLayout>
+
+                    <com.google.android.material.chip.ChipGroup
+                        android:id="@+id/chip_group_emergency_numbers"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:paddingStart="6dp"
+                        android:paddingEnd="6dp"
+                        android:paddingBottom="4dp"
+                        app:chipSpacingHorizontal="2dp"
+                        app:chipSpacingVertical="2dp"
+                        app:singleLine="false"
+                        app:singleSelection="false"
+                        android:visibility="gone" />
+                </LinearLayout>
+
+            </LinearLayout>
+        </ScrollView>
+    </androidx.cardview.widget.CardView>
+
+    <TextView
+        android:id="@+id/tv_info"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:text="Please fill all the required fields."
+        android:visibility="gone"
+        android:textColor="#CC1616"
+        android:fontFamily="@font/poppins"
+        android:textSize="13sp"
+        android:gravity="center"
+        app:layout_constraintTop_toBottomOf="@id/card_input"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <CheckBox
+        android:id="@+id/checkbox_read"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="18dp"
+        android:layout_marginEnd="10dp"
+        android:fontFamily="@font/poppins_semibold"
+        android:paddingLeft="8dp"
+        android:text="I agree to the Privacy Policy and the Terms of Use"
+        android:textColor="#98062D"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/card_input" />
+
+    <Button
+        android:id="@+id/btn_continue"
+        android:layout_width="0dp"
+        android:layout_height="60dp"
+        android:layout_marginStart="30dp"
+        android:layout_marginTop="4dp"
+        android:layout_marginEnd="30dp"
+        android:backgroundTint="#470411"
+        android:fontFamily="@font/poppins_semibold"
+        android:gravity="center"
+        android:stateListAnimator="@null"
+        android:text="Save"
+        android:textColor="@color/off_white"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        app:cornerRadius="20dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/checkbox_read" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
